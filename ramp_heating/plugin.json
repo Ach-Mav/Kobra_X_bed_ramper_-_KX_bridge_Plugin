@@ -1,0 +1,11 @@
+{
+  "id": "ramp_heating",
+  "api_version": 2,
+  "name": "UPS Bed Ramp",
+  "version": "1.0.0",
+  "author": "Tuo Nome",
+  "description": "Pre-heats bed in steps to prevent UPS overload before starting print",
+  "icon": "🌡️",
+  "kind": "service",
+  "entry": "plugin:RampHeatingPlugin"
+}

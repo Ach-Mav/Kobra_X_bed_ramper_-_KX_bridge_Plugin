@@ -1,0 +1,4 @@
+{
+  "lbl_ramp_heating_step": "Ramp Step (°C)",
+  "lbl_ramp_heating_desc": "Set to 0 to disable ramp and heat directly."
+}
